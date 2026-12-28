@@ -8,3 +8,4 @@
 - `docs/companies.js`, `docs/openings.js`: ಕಂಪನಿಗಳು ಮತ್ತು ಅವುಗಳ ಹುದ್ದೆಗಳು
 - `docs/articles.js`, `docs/study.js`: ಲೇಖನಗಳು ಮತ್ತು ವಿದೇಶ ವ್ಯಾಸಂಗ
 - `docs/coaching.js`: UPSC, KPSC ಕೋಚಿಂಗ್, ಶುಲ್ಕ, ಪಿಜಿ ಮತ್ತು ಬಾಡಿಗೆ
+- `docs/jnana.js`: ಜ್ಞಾನ ವಿಭಾಗ, ಹೊಸ ನೇಮಕಾತಿಗಳು ಮತ್ತು ಬದಲಾವಣೆಗಳು
