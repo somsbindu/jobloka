@@ -1,2 +1,10 @@
 # jobloka
 search for suitable jobs here 
+
+ಕನ್ನಡದಲ್ಲಿ ಉದ್ಯೋಗ ಮಾಹಿತಿ. ಸೈಟ್ `docs/` ಫೋಲ್ಡರ್‌ನಲ್ಲಿದೆ, GitHub Pages ಅದನ್ನು ತೋರಿಸುತ್ತದೆ (Settings → Pages → main, /docs).
+
+- `docs/jobs.js`: ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಹುದ್ದೆಗಳು
+- `docs/help.js`: ಶುಲ್ಕ, ಅರ್ಜಿ ತುಂಬುವ ಸಹಾಯ, ತಯಾರಿ ಸಲಹೆ
+- `docs/news.js`: ಪತ್ರಿಕೆ ಮತ್ತು ಕಾಲೇಜು ಹುದ್ದೆಗಳು
+- `docs/companies.js`, `docs/openings.js`: ಕಂಪನಿಗಳು ಮತ್ತು ಅವುಗಳ ಹುದ್ದೆಗಳು
+- `docs/articles.js`, `docs/study.js`: ಲೇಖನಗಳು ಮತ್ತು ವಿದೇಶ ವ್ಯಾಸಂಗ
