@@ -39,8 +39,8 @@ Power Grid Corporation|pow|-|https://www.powergrid.in/en/job-opportunities
 Nestlé India|fmcg|-|https://www.nestle.in/jobs/search-jobs
 Asian Paints|eng|-|-
 Coal India|met|-|https://www.coalindia.in/career-cil/jobs-coal-india/
-Eicher Motors|auto|-|-
-Hindustan Zinc|met|-|-
+Eicher Motors|auto|-|https://eicher.in/careers
+Hindustan Zinc|met|-|https://www.hzlindia.com/careers/join-us
 DMart|ret|-|https://www.dmartindia.com/careers
 Grasim Industries|div|-|https://careers.adityabirla.com/job-search
 Indian Oil|oil|-|https://iocl.com/latest-job-opening
@@ -76,7 +76,7 @@ Hitachi Energy India|pow|hitachi|https://www.hitachienergy.com/careers/open-jobs
 Apollo Hospitals|phar|-|https://www.apollohospitals.com/careers
 Siemens India|eng|siemens|https://jobs.siemens.com/en_US/externaljobs
 Zydus Lifesciences|phar|-|https://www.zyduslife.com/career
-HDFC Life|bank|-|-
+HDFC Life|bank|-|https://hdfclife.com/hdfc-careers
 Bajaj Holdings|bank|-|-
 Bharat Petroleum|oil|-|https://www.bharatpetroleum.in/careers/job-openings.aspx
 Indian Hotels (Taj)|tra|ihcl|https://careers.ihcltata.com/
@@ -93,14 +93,14 @@ Dr. Reddy's|phar|drreddys|https://careers.drreddys.com/jobs
 Britannia|fmcg|-|https://www.britannia.co.in/careers
 Tata Consumer Products|fmcg|-|-
 LG Electronics India|eng|-|-
-Mankind Pharma|phar|-|-
+Mankind Pharma|phar|-|https://careers.mankindpharma.com/
 HDFC Asset Management|bank|-|-
 Canara Bank|bank|-|https://www.canarabank.bank.in/pages/recruitment
 Aurobindo Pharma|phar|-|https://www.aurobindo.com/careers
 Jindal Steel|met|-|-
 Aditya Birla Capital|bank|-|https://careers.adityabirla.com/job-search
 Nykaa|ret|-|https://careers.nykaa.com/
-Polycab India|eng|-|-`;
+Polycab India|eng|-|https://polycab.com/life-at-polycab/careers`;
 const STARTUPS=`PhonePe|fin|phonepe|https://www.phonepe.com/careers/job-openings/
 Dream11|med|-|-
 Razorpay|fin|razorpay|https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited
@@ -249,7 +249,7 @@ const HAND={
 "Spinny":[["Assistant Manager HR Operations", "Gurugram", "https://www.spinny.com/careers/"], ["Senior Product Manager", "Gurugram", "https://www.spinny.com/careers/"], ["Group Product Manager", "Gurugram", "https://www.spinny.com/careers/"], ["Group Product Manager, Autocar India", "Gurugram", "https://www.spinny.com/careers/"], ["Photo Editor (Autocar)", "Mumbai", "https://www.spinny.com/careers/"]],
 "slice":[["Fraud Analyst", "Bengaluru", "https://careers.kula.ai/slice/50605-fraud-analyst?jobs=true"], ["AML Associate", "Bengaluru", "https://careers.kula.ai/slice/50616-aml-associate?jobs=true"], ["Management Auditor", "Bengaluru", "https://careers.kula.ai/slice/50604-management-auditor?jobs=true"], ["Senior Product Analyst", "Bengaluru", "https://careers.kula.ai/slice/50615-senior-product-analyst?jobs=true"], ["SRE 2", "Bengaluru", "https://careers.kula.ai/slice/50600-sre-2?jobs=true"], ["SRE 3", "Bengaluru", "https://careers.kula.ai/slice/50598-sre-3?jobs=true"], ["Assistant Manager - Operations", "Guwahati", "https://careers.kula.ai/slice/50609-assistant-manager-operations?jobs=true"], ["Branch Sales Manager", "India (remote)", "https://careers.kula.ai/slice/50614-branch-sales-manager?jobs=true"], ["Credit Manager", "India (remote)", "https://careers.kula.ai/slice/50612-credit-manager?jobs=true"], ["Branch Head", "India (remote)", "https://careers.kula.ai/slice/50617-branch-head?jobs=true"]],
 "UltraTech Cement":[["Engineer / Senior Engineer / Assistant Manager, Project Electrical (last date 30 December 2026)", "Khor, Madhya Pradesh", "https://careers.adityabirla.com/job-search/job-details/ABG118448", "2026-12-30"], ["Mechanical, packing plant and ball mill (last date 8 January 2027)", "Surat", "https://careers.adityabirla.com/job-search/job-details/ABG116835", "2027-01-08"], ["Projects, civil (last date 24 January 2027)", "Guwahati", "https://careers.adityabirla.com/job-search/job-details/ABG112316", "2027-01-24"]],
-"Hindalco Industries":[["Lead Planning (last date 30 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG117472", "2026-12-30"], ["Technical Service, customer (last date 30 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG116477", "2026-12-30"], ["Operation and Maintenance Support, furnace operator (last date 28 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG116857", "2026-12-28"], ["Unit In-charge (last date 31 December 2026)", "Renusagar, Uttar Pradesh", "https://careers.adityabirla.com/job-search/job-details/ABG115858", "2026-12-31"], ["Stores Issues and Inventory Support (last date 9 January 2027)", "Nagpur", "https://careers.adityabirla.com/job-search/job-details/ABG118458", "2027-01-09"]],
+"Hindalco Industries":[["Lead Planning (last date 30 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG117472", "2026-12-30"], ["Technical Service, customer (last date 30 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG116477", "2026-12-30"], ["Unit In-charge (last date 31 December 2026)", "Renusagar, Uttar Pradesh", "https://careers.adityabirla.com/job-search/job-details/ABG115858", "2026-12-31"], ["Stores Issues and Inventory Support (last date 9 January 2027)", "Nagpur", "https://careers.adityabirla.com/job-search/job-details/ABG118458", "2027-01-09"]],
 "Grasim Industries":[["Unit Logistic Coordinator (last date 1 January 2027)", "Karwar", "https://careers.adityabirla.com/job-search/job-details/ABG118127", "2027-01-01"], ["Front Line Officer - Environment (last date 9 January 2027)", "Bharuch", "https://careers.adityabirla.com/job-search/job-details/ABG117172", "2027-01-09"], ["Front Line Officer - Accounts Payables (last date 31 January 2027)", "Nagda", "https://careers.adityabirla.com/job-search/job-details/ABG118437", "2027-01-31"], ["Section Head - Taxation (last date 5 January 2027)", "Nagda", "https://careers.adityabirla.com/job-search/job-details/ABG116464", "2027-01-05"], ["Central Demand Planning Executive, paints (last date 5 January 2027)", "Mumbai", "https://careers.adityabirla.com/job-search/job-details/ABG116958", "2027-01-05"], ["Area Franchisee Manager, paints (last date 28 February 2027)", "Jodhpur", "https://careers.adityabirla.com/job-search/job-details/ABG116655", "2027-02-28"]],
 "Aditya Birla Capital":[["Customer Service Executive (last date 5 January 2027)", "Hisar", "https://careers.adityabirla.com/job-search/job-details/ABG117333", "2027-01-05"], ["Regional Customer Success Manager (last date 7 January 2027)", "Chennai", "https://careers.adityabirla.com/job-search/job-details/ABG118345", "2027-01-07"], ["CM - HDFC BB (last date 5 January 2027)", "Begusarai", "https://careers.adityabirla.com/job-search/job-details/ABG113276", "2027-01-05"], ["National Sales Manager - HDFC Securities (last date 28 February 2027)", "Mumbai", "https://careers.adityabirla.com/job-search/job-details/ABG118117", "2027-02-28"]],
 "Hindustan Aeronautics (HAL)":[["Visiting Consultant, Medicine, Industrial Health Center (last date 5 January 2027)", "Bengaluru", "https://hal-india.co.in/career", "2027-01-05"]],
