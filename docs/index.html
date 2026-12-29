@@ -136,19 +136,19 @@ footer{background:light-dark(#14181f,#080a0e);color:#fff;padding-block:24px}foot
 <main class="band" id="gt" hidden><div class="in cov" id="gall"><a class="back" href="#top">← <span data-kn>ಮುಖಪುಟ</span><span data-en>Home</span></a><h1><span data-kn>ಗೀತಾಸಾರ</span><span data-en>Geetasara</span></h1><p class="sub"><span data-kn>ಭಗವದ್ಗೀತೆ ಮತ್ತು ಪುರಾಣ ಗ್ರಂಥಗಳು ಹೇಳಿದ ಕಥೆಗಳು, ಏಕಾಗ್ರತೆ ಮತ್ತು ಜೀವನದ ಪಾಠಗಳು. ದಿನಕ್ಕೊಂದು ಕಥೆ, ಹೊಸದು ಮೊದಲು.</span><span data-en>Stories told by the Bhagavad Gita and the Puranas, with lessons on focus and life. One story a day, newest first.</span></p><div id="gkind" class="jg"></div><div id="glist" class="alist"></div></div><article class="read gone" id="gone"></article></main>
 <main class="band" id="reader" hidden><article class="read" id="art"></article></main>
 <footer class="band"><div class="in"><b>Jobloka</b><span><span data-kn>ಖಾಸಗಿ ಮಾಹಿತಿ ತಾಣ, ಸರ್ಕಾರದ್ದಲ್ಲ</span><span data-en>A private information site, not run by the government</span></span></div></footer>
-<script src="jobs.js?v=202612290215"></script>
-<script src="articles.js?v=202612290215"></script>
-<script src="help.js?v=202612290215"></script>
-<script src="study.js?v=202612290215"></script>
-<script src="coaching.js?v=202612290215"></script>
-<script src="college.js?v=202612290215"></script>
-<script src="jnana.js?v=202612290215"></script>
-<script src="geeta.js?v=202612290215"></script>
-<script src="kali.js?v=202612290215"></script>
-<script src="desha.js?v=202612290215"></script>
-<script src="news.js?v=202612290215"></script>
-<script src="openings.js?v=202612290215"></script>
-<script src="companies.js?v=202612290215"></script>
+<script src="jobs.js?v=202612290345"></script>
+<script src="articles.js?v=202612290345"></script>
+<script src="help.js?v=202612290345"></script>
+<script src="study.js?v=202612290345"></script>
+<script src="coaching.js?v=202612290345"></script>
+<script src="college.js?v=202612290345"></script>
+<script src="jnana.js?v=202612290345"></script>
+<script src="geeta.js?v=202612290345"></script>
+<script src="kali.js?v=202612290345"></script>
+<script src="desha.js?v=202612290345"></script>
+<script src="news.js?v=202612290345"></script>
+<script src="openings.js?v=202612290345"></script>
+<script src="companies.js?v=202612290345"></script>
 <script>{
 const $=i=>document.getElementById(i),H=document.documentElement,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -266,7 +266,7 @@ function geeta(){
 const SER=[{id:'kali',list:KALI,K:KK,bg:'jh',t:['ಕಲಿಪುರಾಣ','Kalipurana'],h:['ಕಲಿಪುರಾಣ: ದಿನಕ್ಕೊಂದು ಪಾತ್ರ','Kalipurana: a character a day'],s:['ರಾಮಾಯಣ, ಮಹಾಭಾರತದಂಥ ಮಹಾಕಾವ್ಯಗಳ ಪಾತ್ರಗಳ ಪರಿಚಯ.','Meet the characters of the Ramayana, the Mahabharata and other epics.'],go:['ಪೂರ್ಣ ಪರಿಚಯ ಓದಿ','Read more'],back:['ಎಲ್ಲ ಪಾತ್ರಗಳು','All characters'],all:[n=>`ಎಲ್ಲ ${n} ಪಾತ್ರಗಳನ್ನು ನೋಡಿ`,n=>`See all ${n} characters`],l:['ನಮಗೆ ಪಾಠ','The lesson for us']},
 {id:'desha',list:DESHA,K:DK,bg:'study',t:['ದೇಶಸಾರ','Deshasara'],h:['ದೇಶಸಾರ: ದಿನಕ್ಕೊಂದು ನೆಲದ ಪರಿಚಯ','Deshasara: a place a day'],s:['ರಾಜ್ಯ, ಜಿಲ್ಲೆ, ಸಂಸ್ಕೃತಿ, ಪ್ರವಾಸಿ ಸ್ಥಳ, ಕ್ಷೇತ್ರ ಮಹಿಮೆ ಮತ್ತು ದೇಶಗಳ ಸಮಗ್ರ ಮಾಹಿತಿ.','States, districts, culture, tourist places, holy places and countries, one at a time.'],go:['ಪೂರ್ಣ ಮಾಹಿತಿ ಓದಿ','Read more'],back:['ಎಲ್ಲ ಮಾಹಿತಿ','All entries'],all:[n=>`ಎಲ್ಲ ${n} ಮಾಹಿತಿ ನೋಡಿ`,n=>`See all ${n} entries`],l:['ನೆನಪಿಡಿ','Remember']}];
 for(const c of SER){const w=v=>`<span data-kn>${v[0]}</span><span data-en>${v[1]}</span>`,i=c.id;c.f='';
- c.list.forEach(g=>g.id=i+'-'+g.d+(g.n?'-'+g.n:''));c.list.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:(a.n||1)-(b.n||1));c.on=()=>c.list.length&&(location.hash=='#'+i||location.hash.startsWith('#'+i+'-'));
+ c.list.forEach(g=>g.id=i+'-'+g.d+(g.n?'-'+g.n:''));c.list.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:(b.no||0)-(a.no||0)||(a.n||1)-(b.n||1));c.on=()=>c.list.length&&(location.hash=='#'+i||location.hash.startsWith('#'+i+'-'));
  document.querySelector('nav a[href="#articles"]').insertAdjacentHTML('beforebegin',`<a href="#${i}" id="${i}_nav">${w(c.t)}</a>`);
  $('articles').insertAdjacentHTML('beforebegin',`<section class="band ${c.bg} gt" id="${i}_home"><div class="in"><h2>${w(c.h)}</h2><p class="sub">${w(c.s)}</p><div id="${i}_new"></div></div></section>`);
  $('reader').insertAdjacentHTML('beforebegin',`<main class="band" id="${i}_page" hidden><div class="in cov" id="${i}_all"><a class="back" href="#top">← ${w(['ಮುಖಪುಟ','Home'])}</a><h1>${w(c.t)}</h1><p class="sub">${w([c.s[0]+' ಹೊಸದು ಮೊದಲು.',c.s[1]+' Newest first.'])}</p><div id="${i}_kinds" class="jg"></div><div id="${i}_list" class="alist"></div></div><article class="read gone" id="${i}_one"></article></main>`)}
