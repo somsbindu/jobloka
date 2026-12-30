@@ -232,7 +232,88 @@ Observe.AI|ai|observeai|https://job-boards.greenhouse.io/observeai
 Experian|fin|experian|https://careers.smartrecruiters.com/Experian
 HighRadius|it|highradius|https://job-boards.greenhouse.io/highradius
 ixigo|tra|ixigo|https://careers.smartrecruiters.com/ixigo
-Atlan|it|atlan|https://jobs.ashbyhq.com/atlan`;
+Atlan|it|atlan|https://jobs.ashbyhq.com/atlan
+AccorHotel (Novotel, ibis, Fairmont)|tra|accor|https://careers.smartrecruiters.com/AccorHotel
+AECOM|real|aecom|https://careers.smartrecruiters.com/AECOM2
+Turner & Townsend|real|turnertownsend|https://careers.smartrecruiters.com/TurnerTownsend
+H&M|ret|hm|https://careers.smartrecruiters.com/HMGroup
+NielsenIQ|it|nielseniq|https://careers.smartrecruiters.com/NielsenIQ
+Pure Storage|it|purestorage|https://job-boards.greenhouse.io/purestorage
+Wabtec|eng|wabtec|https://careers.smartrecruiters.com/Wabtec
+AbbVie|phar|abbvie|https://careers.smartrecruiters.com/AbbVie
+Hevo Data|it|hevodata|https://jobs.lever.co/hevodata
+Coupang|ret|coupang|https://job-boards.greenhouse.io/coupang
+Ethos Life|fin|ethoslife|https://job-boards.greenhouse.io/ethoslife
+Anaplan|it|anaplan|https://job-boards.greenhouse.io/anaplan
+Payoneer|fin|payoneer|https://job-boards.greenhouse.io/payoneer
+Zenoti|it|zenoti|https://job-boards.greenhouse.io/zenoti
+Version 1|it|version1|https://careers.smartrecruiters.com/Version1
+Wise|fin|wise|https://careers.smartrecruiters.com/wise
+Arista Networks|it|arista|https://careers.smartrecruiters.com/aristanetworks
+LinkedIn|it|linkedin|https://careers.smartrecruiters.com/LinkedIn3
+Smartsheet|it|smartsheet|https://job-boards.greenhouse.io/smartsheet
+AlphaSense|ai|alphasense|https://job-boards.greenhouse.io/alphasense
+Veeva Systems|phar|veeva|https://jobs.lever.co/veeva
+Hitachi Solutions|it|hitachisolutions|https://careers.smartrecruiters.com/HitachiSolutions
+Xometry|eng|xometry|https://job-boards.greenhouse.io/xometry
+OneTrust|it|onetrust|https://job-boards.greenhouse.io/onetrust
+Endava|it|endava|https://careers.smartrecruiters.com/Endava
+Netradyne|ai|netradyne|https://job-boards.greenhouse.io/netradyne
+ServiceTitan|it|servicetitan|https://jobs.ashbyhq.com/servicetitan
+Roblox|med|roblox|https://job-boards.greenhouse.io/roblox
+Saviynt|it|saviynt|https://jobs.lever.co/saviynt
+HackerRank|it|hackerrank|https://job-boards.greenhouse.io/hackerrank
+Truecaller|it|truecaller|https://job-boards.greenhouse.io/truecaller
+Five9|it|five9|https://job-boards.greenhouse.io/five9
+Scopely|med|scopely|https://job-boards.greenhouse.io/scopely
+Astera Labs|eng|asteralabs|https://job-boards.greenhouse.io/asteralabs
+Navan|tra|navan|https://job-boards.greenhouse.io/tripactions
+Deliveroo|ret|deliveroo|https://job-boards.greenhouse.io/deliveroo
+Nasuni|it|nasuni|https://job-boards.greenhouse.io/nasuni
+JFrog|it|jfrog|https://job-boards.greenhouse.io/jfrog
+Appian|it|appian|https://job-boards.greenhouse.io/appian
+Kong|it|kong|https://jobs.ashbyhq.com/kong
+JumpCloud|it|jumpcloud|https://jobs.lever.co/jumpcloud
+OpenAI|ai|openai|https://jobs.ashbyhq.com/openai
+Graphcore|ai|graphcore|https://job-boards.greenhouse.io/graphcore
+SentinelOne|it|sentinelone|https://job-boards.greenhouse.io/sentinellabs
+Sumo Logic|it|sumologic|https://job-boards.greenhouse.io/sumologic
+Twilio|it|twilio|https://job-boards.greenhouse.io/twilio
+Grab|tra|grab|https://careers.smartrecruiters.com/Grab
+SGS|sci|sgs|https://careers.smartrecruiters.com/SGS
+ClickHouse|it|clickhouse|https://jobs.ashbyhq.com/clickhouse
+Druva|it|druva|https://job-boards.greenhouse.io/druva
+Elastic|it|elastic|https://job-boards.greenhouse.io/elastic
+Toast|it|toast|https://job-boards.greenhouse.io/toast
+Anthropic|ai|anthropic|https://job-boards.greenhouse.io/anthropic
+Turing|ai|turing|https://job-boards.greenhouse.io/turing
+ZoomInfo|it|zoominfo|https://job-boards.greenhouse.io/zoominfo
+Zuora|it|zuora|https://job-boards.greenhouse.io/zuora
+Harness|it|harness|https://job-boards.greenhouse.io/harnessinc
+Datadog|it|datadog|https://job-boards.greenhouse.io/datadog
+Samsara|it|samsara|https://job-boards.greenhouse.io/samsara
+Flexport|tra|flexport|https://job-boards.greenhouse.io/flexport
+6sense|it|sixsense|https://job-boards.greenhouse.io/6sense
+SpotDraft|it|spotdraft|https://jobs.ashbyhq.com/spotdraft
+Ubisoft|med|ubisoft|https://careers.smartrecruiters.com/Ubisoft2
+Coinbase|fin|coinbase|https://job-boards.greenhouse.io/coinbase
+New Relic|it|newrelic|https://job-boards.greenhouse.io/newrelic
+Yugabyte|it|yugabyte|https://job-boards.greenhouse.io/yugabyte
+Turvo|tra|turvo|https://jobs.lever.co/turvo
+Tenstorrent|ai|tenstorrent|https://job-boards.greenhouse.io/tenstorrent
+Cerebras|ai|cerebras|https://jobs.ashbyhq.com/cerebras
+Expeditors|tra|expeditors|https://careers.smartrecruiters.com/Expeditors
+Roku|med|roku|https://job-boards.greenhouse.io/roku
+Mixpanel|it|mixpanel|https://job-boards.greenhouse.io/mixpanel
+Jumio|it|jumio|https://job-boards.greenhouse.io/jumio
+Gainsight|it|gainsight|https://jobs.ashbyhq.com/gainsight
+LaunchDarkly|it|launchdarkly|https://job-boards.greenhouse.io/launchdarkly
+Outreach|it|outreach|https://jobs.lever.co/outreach
+Agoda|tra|agoda|https://job-boards.greenhouse.io/agoda
+BitGo|fin|bitgo|https://job-boards.greenhouse.io/bitgo
+Crypto.com|fin|cryptocom|https://jobs.lever.co/crypto
+Entain|med|entain|https://careers.smartrecruiters.com/Entain
+Figma|it|figma|https://job-boards.greenhouse.io/figma`;
 const SP='https://careers.sunpharma.com/job/',UL='https://careers.unilever.com/en/job/',VI='https://careers.vodafoneidea.com/job/',TM='https://careers.techmahindra.com/CurrentOpportunity.aspx',SL='https://www.sbilife.co.in/en/about-us/careers-opportunity',BE='https://bel-india.in/wp-content/uploads/2026/12/';
 const HAND={
 'Shiprocket':[['Lead - Public Relations','Gurugram','https://careers.shiprocket.in/jobs/lead-public-relations/'],['Senior DevOps Engineer','Gurugram','https://careers.shiprocket.in/jobs/senior-devops-engineer-fastrr/'],['Senior Software Engineer, Java backend','Gurugram','https://careers.shiprocket.in/jobs/senior-software-engineer-backend-developer-java-fastrr/'],['Video Editor','Gurugram','https://careers.shiprocket.in/jobs/video-editor-fastrr/'],['Associate Product Manager / Product Manager','Gurugram','https://careers.shiprocket.in/jobs/associate-product-manager-product-manager-fastrr/'],['Business Development Manager, sales','Gurugram','https://careers.shiprocket.in/jobs/business-development-manager-sales-fastrr/']],
