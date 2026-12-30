@@ -131,6 +131,8 @@ svg.pic{stroke:none;width:100%;height:auto}
 @media(max-width:860px){.hero .in,.num{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr);gap:16px}.how li{grid-template-columns:24px 40px minmax(0,1fr);align-items:center;gap:0 12px}.how div{grid-column:3;margin:0}}
 @media(max-width:560px){.top{padding-top:10px;gap:10px}.logo svg{width:52px;height:52px}.logo{gap:10px}.logo b{font-size:38px}.tr{gap:4px 10px}#hsaved{padding-left:10px}#hsaved span{display:none}.hs select{flex-basis:112px;padding:6px 4px;font-size:15px}.hs input{padding-left:12px}.tru{grid-template-columns:minmax(0,1fr);gap:9px}.tru li{align-items:center;font-size:16px}.tru b{display:inline}.aud,#soon{grid-template-columns:minmax(0,1fr)}.aud{padding:20px 18px;gap:18px}.cat{grid-template-columns:repeat(2,minmax(0,1fr))}.num dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0;padding:20px 6px}.num dl div{padding-left:18px}.num dl div:nth-child(odd){border:0}.job{padding:16px}.menu nav{gap:0 16px;padding:10px 16px}.menu nav a{font-size:16px}}
 @media(max-width:380px){.logo svg{width:46px;height:46px}.logo b{font-size:33px}}@media(max-width:340px){.logo svg{display:none}}
+#outs{margin-top:30px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--tint);scroll-margin-top:16px}#outs h2{font-size:21px;margin:0 0 6px}#outs p{margin:4px 0 0}#outs .ops+h2,#outs .om+h2{margin-top:26px}#outs .ops{margin-bottom:6px}.om{min-height:44px;border:0;background:none;color:var(--green);font-weight:600;text-decoration:underline;padding:0}
+.og{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}.og a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);text-decoration:none;color:var(--ink)}.og b{display:block;color:var(--green);font-weight:600}.og span{font-size:15.500px;color:var(--soft)}.og a:hover b{text-decoration:underline}.ow{font-size:16px;color:var(--soft)}@media(max-width:560px){#outs{padding:18px 16px}.og{grid-template-columns:minmax(0,1fr);gap:10px}}
 </style></head><body>
 <header class="band"><div class="in top"><a class="logo" href="#top" id="top"><svg viewBox="0 0 44 44"><rect y="11" width="44" height="29" rx="6" fill="#2f7f4f"/><path d="M14 11V8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v3" fill="none" stroke="#dd9a35" stroke-width="3.500"/><path d="M0 22q22 9 44 0" fill="none" stroke="#fff" stroke-width="2.500"/><rect x="18" y="22" width="8" height="8" rx="2" fill="#e8715b"/></svg><span><b>Job<i>loka</i></b><small><span data-kn>ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಉದ್ಯೋಗಗಳು</span><span data-en>Government and private jobs</span></small></span></a>
 <form class="hs" role="search" id="hs"><input id="q" type="search" autocomplete="off" enterkeyhint="search"><select id="hdep"></select><button id="hgo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500 20.500 20.500"/></svg></button></form>
@@ -150,7 +152,7 @@ svg.pic{stroke:none;width:100%;height:auto}
 <div class="num"><dl class="pan" id="nums"></dl><a class="pan wa" href="https://wa.me/?text=Jobloka%3A%20https%3A%2F%2Fjobs.suddisara.com%2F" target="_blank" rel="noopener"><b><span data-kn>ಗೆಳೆಯರಿಗೂ ತಿಳಿಸಿ</span><span data-en>Tell your friends</span></b><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#2fb457"/><path d="M9 31l1.700-6A12 12 0 1 1 15.300 29.500z" fill="#fff"/><path d="M15.500 13.500c1-1 2-.8 2.400.2l.8 1.900c.3.800-1 1.500-.8 2.100.7 1.800 2.200 3.300 4.200 4.100.6.200 1.300-1.300 2-1l2 1c1 .5.900 1.600.2 2.500-3 3.400-13-4.600-10.800-10.800z" fill="#2fb457"/></svg><span><span data-kn>ಈ ತಾಣವನ್ನು WhatsAppನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ.</span><span data-en>Share this site on WhatsApp.</span></span></a></div>
 <div class="soon"><h2 class="mid ln"><span data-kn>ಶೀಘ್ರದಲ್ಲೇ ಮುಕ್ತಾಯ</span><span data-en>Closing soon</span></h2><div id="soon"></div></div></div></section>
 <main class="band" id="jobs"><div class="in"><div id="sec"></div><div class="main"><aside><div id="depts"></div></aside>
-<div><div class="bar"><b id="n" aria-live="polite"></b><button id="savedb"></button><button id="clear"></button></div><div id="list"></div></div></div></div></main>
+<div><div class="bar"><b id="n" aria-live="polite"></b><button id="savedb"></button><button id="clear"></button><button id="outgo" hidden></button></div><div id="list"></div><section id="outs" hidden></section></div></div></div></main>
 <section class="band cob"><div class="in"><h2><span data-kn>ದೊಡ್ಡ ಕಂಪನಿಗಳು ಮತ್ತು ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳಲ್ಲಿ ಉದ್ಯೋಗ</span><span data-en>Jobs at big companies and startups</span></h2><p class="sub" id="cosum"></p><div class="gos" id="cogo"></div></div></section>
 <section class="band study" id="exams"><div class="in"><h2><span data-kn>UPSC, KPSC ತಯಾರಿ ಮತ್ತು ಕೋಚಿಂಗ್</span><span data-en>UPSC and KPSC preparation and coaching</span></h2><p class="sub"><span data-kn>ಗ್ರೂಪ್ ಸಿ ಇಂದ IAS ವರೆಗೆ: ಕರ್ನಾಟಕದಲ್ಲಿ ಕೋಚಿಂಗ್ ಎಲ್ಲಿದೆ, ಎಷ್ಟು ಖರ್ಚು, ಎಲ್ಲಿ ಉಳಿಯಬಹುದು.</span><span data-en>From Group C to IAS: where to find coaching in Karnataka, what it costs and where to stay.</span></p><p id="kopen"></p><dl id="pquick" class="quick"></dl><div class="gos" id="kgo"></div><div id="preps" class="alist"></div></div></section>
 <section class="band arts clh" id="colleges"><div class="in"><h2><span data-kn>ಕಾಲೇಜು ರಂಗ: ಕರ್ನಾಟಕದ ಕಾಲೇಜುಗಳು</span><span data-en>College guide: Karnataka’s colleges</span></h2><p class="sub"><span data-kn>ಏನು ಓದಲು ಯಾವ ಕಾಲೇಜು ಉತ್ತಮ? ಶುಲ್ಕ, ಹಾಸ್ಟೆಲ್, ಕ್ಯಾಂಪಸ್ ಸೆಲೆಕ್ಷನ್ ಮತ್ತು ಶ್ರೇಯಾಂಕ ಒಂದೇ ಕಡೆ.</span><span data-en>Which college suits which course? Fees, hostels, campus selection and rankings in one place.</span></p><p id="clopen"></p><dl id="clquick" class="quick"></dl><div class="gos" id="clgo"></div><div id="clarts" class="alist"></div></div></section>
@@ -174,21 +176,21 @@ svg.pic{stroke:none;width:100%;height:auto}
 <main class="band" id="gt" hidden><div class="in cov" id="gall"><a class="back" href="#top">← <span data-kn>ಮುಖಪುಟ</span><span data-en>Home</span></a><h1><span data-kn>ಗೀತಾಸಾರ</span><span data-en>Geetasara</span></h1><p class="sub"><span data-kn>ಭಗವದ್ಗೀತೆ ಮತ್ತು ಪುರಾಣ ಗ್ರಂಥಗಳು ಹೇಳಿದ ಕಥೆಗಳು, ಏಕಾಗ್ರತೆ ಮತ್ತು ಜೀವನದ ಪಾಠಗಳು. ದಿನಕ್ಕೊಂದು ಕಥೆ, ಹೊಸದು ಮೊದಲು.</span><span data-en>Stories told by the Bhagavad Gita and the Puranas, with lessons on focus and life. One story a day, newest first.</span></p><div id="gkind" class="jg"></div><div id="glist" class="alist"></div></div><article class="read gone" id="gone"></article></main>
 <main class="band" id="reader" hidden><article class="read" id="art"></article></main>
 <footer class="band"><div class="in"><b>Jobloka</b><span><span data-kn>ಖಾಸಗಿ ಮಾಹಿತಿ ತಾಣ, ಸರ್ಕಾರದ್ದಲ್ಲ</span><span data-en>A private information site, not run by the government</span></span></div></footer>
-<script src="jobs.js?v=202612300722"></script>
-<script src="articles.js?v=202612300722"></script>
-<script src="help.js?v=202612300722"></script>
-<script src="study.js?v=202612300722"></script>
-<script src="coaching.js?v=202612300722"></script>
-<script src="college.js?v=202612300722"></script>
-<script src="scholarship.js?v=202612300722"></script>
-<script src="loan.js?v=202612300722"></script>
-<script src="jnana.js?v=202612300722"></script><script src="quiz.js?v=202612300722"></script>
-<script src="geeta.js?v=202612300722"></script>
-<script src="kali.js?v=202612300722"></script>
-<script src="desha.js?v=202612300722"></script>
-<script src="news.js?v=202612300722"></script>
-<script src="openings.js?v=202612300722"></script>
-<script src="companies.js?v=202612300722"></script>
+<script src="jobs.js?v=202612300805"></script>
+<script src="articles.js?v=202612300805"></script>
+<script src="help.js?v=202612300805"></script>
+<script src="study.js?v=202612300805"></script>
+<script src="coaching.js?v=202612300805"></script>
+<script src="college.js?v=202612300805"></script>
+<script src="scholarship.js?v=202612300805"></script>
+<script src="loan.js?v=202612300805"></script>
+<script src="jnana.js?v=202612300805"></script><script src="quiz.js?v=202612300805"></script>
+<script src="geeta.js?v=202612300805"></script>
+<script src="kali.js?v=202612300805"></script>
+<script src="desha.js?v=202612300805"></script>
+<script src="news.js?v=202612300805"></script>
+<script src="openings.js?v=202612300805"></script>
+<script src="companies.js?v=202612300805"></script>
 <script>{
 const $=i=>document.getElementById(i),H=document.documentElement,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -198,19 +200,117 @@ const S={q:'',sec:'',reg:'all',qual:'',dep:'',sv:false,lang:get('ud-lang','kn')}
 const dep={};DEPTS.forEach(d=>d[4].split(' ').forEach(i=>dep[i]=d[0]));
 const D=s=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d)},left=s=>{const t=new Date;t.setHours(0,0,0,0);return Math.round((D(s)-t)/864e5)};
 const ico=p=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`;
+// Search beyond our own list: company openings plus links that run the same search on outside job sites. Kannada words are turned into English for those sites.
+// PLACES: names to match (Kannada stems and English) | name on this site | name outside sites know | k = Karnataka
+const PLACES=`ಬೆಂಗಳೂರು,ಬೆಂಗಳೂರ,bengaluru,bangalore,blr|Bengaluru|Bangalore|k
+ಮೈಸೂರು,ಮೈಸೂರ,mysuru,mysore|Mysuru|Mysore|k
+ಮಂಗಳೂರು,ಮಂಗಳೂರ,mangaluru,mangalore|Mangaluru|Mangalore|k
+ಹುಬ್ಬಳ್ಳಿ,hubballi,hubli|Hubballi|Hubli|k
+ಧಾರವಾಡ,dharwad,dharwar|Dharwad|Dharwad|k
+ಬೆಳಗಾವಿ,belagavi,belgaum|Belagavi|Belgaum|k
+ಕಲಬುರಗಿ,ಕಲಬುರ್ಗಿ,ಗುಲ್ಬರ್ಗ,kalaburagi,gulbarga|Kalaburagi|Gulbarga|k
+ಬಳ್ಳಾರಿ,ballari,bellary|Ballari|Bellary|k
+ವಿಜಯನಗರ,ಹೊಸಪೇಟೆ,vijayanagara,hosapete,hospet|Hosapete|Hospet|k
+ವಿಜಯಪುರ,ಬಿಜಾಪುರ,vijayapura,bijapur|Vijayapura|Bijapur|k
+ದಾವಣಗೆರೆ,davanagere,davangere|Davanagere|Davangere|k
+ಶಿವಮೊಗ್ಗ,shivamogga,shimoga|Shivamogga|Shimoga|k
+ತುಮಕೂರು,ತುಮಕೂರ,tumakuru,tumkur|Tumakuru|Tumkur|k
+ಉಡುಪಿ,udupi|Udupi|Udupi|k
+ಮಣಿಪಾಲ,manipal|Manipal|Manipal|k
+ಹಾಸನ,hassan|Hassan|Hassan|k
+ಮಂಡ್ಯ,mandya|Mandya|Mandya|k
+ಕೋಲಾರ,kolar|Kolar|Kolar|k
+ರಾಯಚೂರು,ರಾಯಚೂರ,raichur|Raichur|Raichur|k
+ಬೀದರ,ಬೀದರ್,bidar|Bidar|Bidar|k
+ಕೊಪ್ಪಳ,koppal|Koppal|Koppal|k
+ಗದಗ,gadag|Gadag|Gadag|k
+ಹಾವೇರಿ,haveri|Haveri|Haveri|k
+ಬಾಗಲಕೋಟೆ,bagalkot,bagalkote|Bagalkot|Bagalkot|k
+ಯಾದಗಿರಿ,yadgir|Yadgir|Yadgir|k
+ಚಿತ್ರದುರ್ಗ,chitradurga|Chitradurga|Chitradurga|k
+ಚಿಕ್ಕಮಗಳೂರು,ಚಿಕ್ಕಮಗಳೂರ,chikkamagaluru,chikmagalur|Chikkamagaluru|Chikmagalur|k
+ಚಿಕ್ಕಬಳ್ಳಾಪುರ,chikkaballapura,chikballapur|Chikkaballapura|Chikkaballapur|k
+ಚಾಮರಾಜನಗರ,chamarajanagar|Chamarajanagar|Chamarajanagar|k
+ಕೊಡಗು,ಕೊಡಗಿ,ಮಡಿಕೇರಿ,kodagu,coorg,madikeri|Kodagu|Coorg|k
+ರಾಮನಗರ,ramanagara,ramanagar|Ramanagara|Ramanagara|k
+ಕಾರವಾರ,karwar|Karwar|Karwar|k
+ಉತ್ತರ ಕನ್ನಡ,uttara kannada|Uttara Kannada|Karwar|k
+ದಕ್ಷಿಣ ಕನ್ನಡ,dakshina kannada|Dakshina Kannada|Mangalore|k
+ಕರ್ನಾಟಕ,karnataka|Karnataka||k
+ಹೈದರಾಬಾದ,hyderabad|Hyderabad|Hyderabad
+ಚೆನ್ನೈ,chennai|Chennai|Chennai
+ಮುಂಬೈ,ಮುಂಬಯಿ,mumbai|Mumbai|Mumbai
+ಪುಣೆ,pune|Pune|Pune
+ನವದೆಹಲಿ,ದೆಹಲಿ,delhi|Delhi|Delhi
+ಗೋವಾ,goa|Goa|Goa
+ಕೇರಳ,kerala|Kerala|Kerala
+ಕೊಚ್ಚಿ,kochi|Kochi|Kochi
+ಕೋಲ್ಕತ,ಕೊಲ್ಕತ್ತ,kolkata|Kolkata|Kolkata
+ಗುರುಗ್ರಾಮ,gurugram,gurgaon|Gurugram|Gurgaon
+ನೋಯ್ಡಾ,ನೊಯಿಡಾ,noida|Noida|Noida`.split('\n').map(l=>{const[a,n,o,k]=l.split('|');return{a:a.split(','),n,o,k:!!k}});
+// WORDS: Kannada stems = English search word
+const WORDS=`ಶಾಲಾ ಶಿಕ್ಷಕ=school teacher;ಶಿಕ್ಷಕ,ಶಿಕ್ಷಕಿ,ಟೀಚರ್=teacher;ಉಪನ್ಯಾಸಕ,ಲೆಕ್ಚರರ್=lecturer;ಪ್ರಾಧ್ಯಾಪಕ,ಪ್ರೊಫೆಸರ್=professor;ಸಾಫ್ಟ್ವೇರ್,ಸಾಫ್ಟವೇರ್=software;ಹಾರ್ಡ್ವೇರ್=hardware;ಐಟಿಐ=ITI;ಐಟಿ=software;ಎಂಜಿನಿಯರ,ಇಂಜಿನಿಯರ,ಎಂಜಿನಿಯರ್,ಇಂಜಿನಿಯರ್,ಅಭಿಯಂತರ=engineer;ಡೆವಲಪರ್=developer;ಪ್ರೋಗ್ರಾಮರ್=programmer;ಟೆಸ್ಟರ್,ಟೆಸ್ಟಿಂಗ್=testing;ಡೇಟಾ ಎಂಟ್ರಿ,ಡಾಟಾ ಎಂಟ್ರಿ=data entry;ಡೇಟಾ,ಡಾಟಾ=data;ಕಂಪ್ಯೂಟರ್,ಗಣಕ=computer;ಚಾಲಕ,ಡ್ರೈವರ್=driver;ನಿರ್ವಾಹಕ,ಕಂಡಕ್ಟರ್=conductor;ಸ್ಟಾಫ್ ನರ್ಸ್=staff nurse;ನರ್ಸ್,ನರ್ಸಿಂಗ್,ಶುಶ್ರೂಷ,ದಾದಿ=nurse;ವೈದ್ಯಕೀಯ=medical;ವೈದ್ಯ,ಡಾಕ್ಟರ್=doctor;ಫಾರ್ಮಸಿ,ಫಾರ್ಮಾಸಿಸ್ಟ್,ಔಷಧ=pharmacist;ಲ್ಯಾಬ್,ಪ್ರಯೋಗಾಲಯ=lab technician;ಆಸ್ಪತ್ರೆ=hospital;ಆರೋಗ್ಯ=health;ಅಕೌಂಟೆಂಟ್,ಅಕೌಂಟ್ಸ್,ಲೆಕ್ಕಿಗ,ಲೆಕ್ಕಾಧಿಕಾರಿ,ಲೆಕ್ಕಪತ್ರ=accountant;ಗುಮಾಸ್ತ,ಕ್ಲರ್ಕ್=clerk;ಕಚೇರಿ ಸಹಾಯಕ,ಆಫೀಸ್ ಬಾಯ್=office assistant;ಕಚೇರಿ,ಆಫೀಸ್=office;ಸಹಾಯಕ,ಅಸಿಸ್ಟೆಂಟ್=assistant;ಮ್ಯಾನೇಜರ್,ವ್ಯವಸ್ಥಾಪಕ=manager;ಮೇಲ್ವಿಚಾರಕ,ಸೂಪರ್ವೈಸರ್=supervisor;ಅಧಿಕಾರಿ,ಆಫೀಸರ್=officer;ಬ್ಯಾಂಕ,ಬ್ಯಾಂಕ್,ಬ್ಯಾಂಕಿಂಗ್=bank;ಪೊಲೀಸ್,ಪೋಲಿಸ್,ಪೊಲೀಸ,ಪೋಲೀಸ್=police;ಕಾನ್ಸ್ಟೇಬಲ್,ಕಾನ್‌ಸ್ಟೆಬಲ್,ಪೇದೆ=constable;ಸೇನೆ,ಸೈನಿಕ,ಸೈನ್ಯ=army;ಅಗ್ನಿವೀರ=agniveer;ರೈಲ್ವೆ,ರೈಲ್ವೇ,ರೈಲು=railway;ಮೆಟ್ರೊ,ಮೆಟ್ರೋ=metro;ಅಂಚೆ,ಪೋಸ್ಟ್ ಆಫೀಸ್=post office;ಅರಣ್ಯ=forest;ಕೃಷಿ=agriculture;ತೋಟಗಾರಿಕೆ=horticulture;ಪಶು=veterinary;ನ್ಯಾಯಾಲಯ,ಕೋರ್ಟ್=court;ವಕೀಲ,ಕಾನೂನು=legal;ಅಂಗನವಾಡಿ=anganwadi;ಗ್ರಾಮ ಪಂಚಾಯ=gram panchayat;ಪಂಚಾಯ=panchayat;ಗ್ರಂಥಪಾಲ,ಗ್ರಂಥಾಲಯ,ಲೈಬ್ರರಿ=librarian;ಶೀಘ್ರಲಿಪಿ,ಸ್ಟೆನೊ=stenographer;ಟೈಪಿಸ್ಟ್,ಬೆರಳಚ್ಚು=typist;ಸ್ವಾಗತಕಾರ,ರಿಸೆಪ್ಷನಿಸ್ಟ್=receptionist;ಸೇಲ್ಸ್,ಮಾರಾಟ=sales;ಮಾರ್ಕೆಟಿಂಗ್,ಮಾರುಕಟ್ಟೆ=marketing;ಡಿಜಿಟಲ್=digital;ಗ್ರಾಹಕ,ಕಸ್ಟಮರ್=customer service;ಕಾಲ್ ಸೆಂಟರ್=call center;ಬಿಪಿಒ=BPO;ಎಚ್ಆರ್,ಹೆಚ್ಆರ್,ಮಾನವ ಸಂಪನ್ಮೂಲ=HR;ಎಲೆಕ್ಟ್ರಿಷಿಯನ್,ಎಲೆಕ್ಟ್ರೀಷಿಯನ್=electrician;ಎಲೆಕ್ಟ್ರಿಕಲ್,ವಿದ್ಯುತ್=electrical;ಎಲೆಕ್ಟ್ರಾನಿಕ್=electronics;ಮೆಕ್ಯಾನಿಕಲ್=mechanical;ಮೆಕ್ಯಾನಿಕ್=mechanic;ಸಿವಿಲ್=civil;ಫಿಟ್ಟರ್=fitter;ವೆಲ್ಡರ್,ವೆಲ್ಡಿಂಗ್=welder;ಪ್ಲಂಬರ್,ಕೊಳಾಯಿ=plumber;ಬಡಗಿ,ಕಾರ್ಪೆಂಟರ್=carpenter;ಆಪರೇಟರ್=operator;ತಂತ್ರಜ್ಞ,ಟೆಕ್ನಿಷಿಯನ್=technician;ಸೆಕ್ಯುರಿಟಿ,ಭದ್ರತಾ,ಕಾವಲುಗಾರ=security guard;ಡೆಲಿವರಿ=delivery;ಅಡುಗೆ,ಬಾಣಸಿಗ,ಕುಕ್=cook;ಹೋಟೆಲ್=hotel;ಹೌಸ್ಕೀಪಿಂಗ್,ಸ್ವಚ್ಛತಾ,ಕ್ಲೀನರ್=housekeeping;ಟೈಲರ್,ಹೊಲಿಗೆ=tailor;ಬ್ಯೂಟಿಷಿಯನ್,ಬ್ಯೂಟಿ=beautician;ಗಾರ್ಮೆಂಟ್,ಉಡುಪು=garment;ಕಾರ್ಖಾನೆ,ಫ್ಯಾಕ್ಟರಿ=factory;ಉತ್ಪಾದನೆ,ಉತ್ಪಾದನಾ=production;ಗೋದಾಮು,ಉಗ್ರಾಣ=warehouse;ವಿನ್ಯಾಸ,ಡಿಸೈನರ್=designer;ಪತ್ರಕರ್ತ,ಪತ್ರಿಕೋದ್ಯಮ,ವರದಿಗಾರ=journalist;ಸಂಪಾದಕ,ಎಡಿಟರ್=editor;ಕಂಟೆಂಟ್=content writer;ಅನುವಾದ=translator;ಮಾಧ್ಯಮ=media;ಛಾಯಾಗ್ರಾಹಕ,ಫೋಟೊ,ಫೋಟೋ=photographer;ಮನೆಯಿಂದ,ವರ್ಕ್ ಫ್ರಮ್ ಹೋಮ್,ವರ್ಕ್ ಫ್ರಂ ಹೋಮ್=work from home;ಪಾರ್ಟ್ ಟೈಮ್,ಪಾರ್ಟ್ಟೈಮ್,ಅರೆಕಾಲಿಕ=part time;ಇಂಟರ್ನ್=intern;ಅಪ್ರೆಂಟಿಸ್,ಅಪ್ರೆಂಟಿಶಿಪ್=apprentice;ತರಬೇತಿ,ಟ್ರೈನಿ=trainee;ಹೊಸಬ,ಫ್ರೆಶರ್=fresher;ಕನ್ನಡ=kannada;ಇಂಗ್ಲಿಷ್=english;ಗಣಿತ=maths;ವಿಜ್ಞಾನಿ=scientist;ವಿಜ್ಞಾನ=science;ಸಂಶೋಧನೆ,ಸಂಶೋಧಕ=research;ಎಸ್ಎಸ್ಎಲ್ಸಿ,ಹತ್ತನೇ ತರಗತಿ=10th pass;ಪಿಯುಸಿ=12th pass;ಡಿಪ್ಲೊಮಾ,ಡಿಪ್ಲೋಮಾ=diploma;ಸ್ನಾತಕೋತ್ತರ=postgraduate;ಪದವೀಧರ,ಪದವಿ=graduate;ಕಂದಾಯ=revenue;ಶಿಕ್ಷಣ=education;ರಕ್ಷಣಾ,ರಕ್ಷಣೆ=defence;ವಿಮಾನ=airport;ವಿಮೆ=insurance`.replace(/[\u200c\u200d]/g,'').split(';').map(l=>{const[a,n]=l.split('=');return{a:a.split(','),n}});
+const NOISE=/^(jobs?|vacanc(y|ies)|openings?|recruitments?|in|at|for|near|the|ಉದ್ಯೋಗ.*|ಕೆಲಸ.*|ಹುದ್ದೆ.*|ಜಾಬ್.*|ನೇಮಕಾತಿ.*|ಖಾಲಿ|ಬೇಕು|ಇಲಾಖೆ.*|ಜಿಲ್ಲೆ.*|ನಗರ.*|ಹತ್ತಿರ|ಮತ್ತು|ಇರುವ)$/;
+const GOVT=/^(ಸರ್ಕಾರಿ|ಸರಕಾರಿ|government|govt|govt\.|sarkari)$/,PRIV=/^(ಖಾಸಗಿ|private|pvt)$/;
+const clean=s=>s.toLowerCase().replace(/[\u200c\u200d]/g,'');
+const DEPWORD={power:'electrical',court:'court',edu:'teacher',agri:'agriculture',police:'police',local:'panchayat',health:'hospital',eng:'engineer',bank:'bank',other:'research','p-news':'','p-edu':'lecturer','p-it':'software','p-off':'customer service','p-sale':'sales','p-mfg':'production','p-fairs':'fresher'};
+// Splits a search into units: {t: as typed, en: English word, p: place, g/v: government/private}
+function units(q){
+ const w=clean(q).split(/[\s,]+/).filter(Boolean),out=[];
+ for(let i=0;i<w.length;i++){
+  let hit=null;
+  for(const n of[3,2,1]){if(i+n>w.length)continue;const s=w.slice(i,i+n).join(' '),kn=/[\u0c80-\u0cff]/.test(s);
+   const ok=a=>kn?s.startsWith(a)&&(a.split(' ').length==n):s==a,p=PLACES.find(p=>p.a.some(ok));
+   if(p){hit={t:s,p};i+=n-1;break}
+   const d=kn&&WORDS.find(d=>d.a.some(ok));if(d){hit={t:s,en:d.n};i+=n-1;break}}
+  if(!hit){const s=w[i];hit=NOISE.test(s)?null:GOVT.test(s)?{t:s,g:1}:PRIV.test(s)?{t:s,v:1}:{t:s,en:/[\u0c80-\u0cff]/.test(s)?'':s}}
+  if(hit)out.push(hit)}
+ return out}
+const has=(txt,a)=>a.length>3||/[^\x00-\x7f]/.test(a)?txt.includes(a):(' '+txt.replace(/[^a-z0-9+#.]+/g,' ')+' ').includes(' '+a+' ');
+const hitOwn=(u,txt,priv)=>u.g?!priv:u.v?priv:txt.includes(u.t)||!!u.en&&u.en!=u.t&&has(txt,clean(u.en))||!!u.p&&u.p.a.some(a=>txt.includes(clean(a)));
+const HSET=new Set(Object.values(HAND).flat()),alive=j=>!j[3]||j[3].length<10||!HSET.has(j)||left(j[3])>=0;
+const KAR=new RegExp(PLACES.filter(p=>p.k).flatMap(p=>[p.n,p.o]).filter(Boolean).join('|'),'i');
+let oall='';
+function outside(own){
+ const e=S.lang=='en',us=units(S.q),on=!S.sv&&(us.length||S.dep),box=$('outs');box.hidden=!on;$('outgo').hidden=!on||!own;if(!on)return;
+ const gov=S.sec=='g'||us.some(u=>u.g)||!S.sec&&!us.some(u=>u.v)&&S.dep&&!S.dep.startsWith('p-'),pr=S.sec=='p'||us.some(u=>u.v)||S.dep.startsWith('p-');
+ const pl=us.find(u=>u.p)?.p,rest=us.filter(u=>!u.p&&!u.g&&!u.v),raw=rest.filter(u=>!u.en),dw=!rest.length&&DEPWORD[S.dep]||'',role=rest.map(u=>u.en).filter(Boolean).join(' ')||dw;
+ const lost=raw.length&&!role;
+ // 1. openings on company career pages
+ let co=[];
+ if(!gov&&rest.length&&!raw.length||!gov&&pl&&pl.o&&!rest.length||!gov&&dw){const seen=new Set;
+  for(const c of CO)for(const v of c.l)for(const j of v.jobs){if(seen.has(j[2])||!alive(j))continue;const txt=clean(j[0]+' '+v.n),at=clean(j[1]);
+   if((rest.length?rest.map(u=>u.en):dw?[dw]:[]).every(r=>clean(r).split(' ').every(x=>(' '+txt.replace(/[^a-z0-9+#.]+/g,' ')+' ').includes(' '+x+(x.length<4?' ':''))))&&(!pl||(pl.o?pl.a.some(a=>at.includes(a)):KAR.test(at)))&&(S.reg!='k'||KAR.test(at))){seen.add(j[2]);co.push([...j.slice(0,3),v.n,KAR.test(at)])}}
+  co.sort((a,b)=>b[4]-a[4])}
+ const key=S.q+'|'+S.dep,n=oall==key?co.length:6;
+ // 2. the same search on outside sites
+ const city=pl?.o||'',ka=!pl||pl.k,area=city||(S.reg=='i'?'India':'Karnataka'),loc=city?city+(ka?', Karnataka':''):area,E=encodeURIComponent;
+ const slug=s=>s.toLowerCase().replace(/c\+\+/g,'c plus plus').replace(/c#/g,'c sharp').replace(/\.net\b/g,' dot net').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),sl=(role?slug(role)+'-':'')+'jobs-in-'+slug(area);
+ const text=rest.map(u=>u.en||u.t).join(' ')||role,L=[];
+ if(!gov){L.push(['Google Jobs',e?'Jobs gathered from many sites':'ಹಲವು ತಾಣಗಳ ಹುದ್ದೆಗಳು ಒಂದೇ ಕಡೆ',`https://www.google.com/search?q=${E(`${text} jobs in ${area}`.trim())}&udm=8`]);
+  if(!lost)L.push(['Naukri',e?'Private jobs of every kind':'ಎಲ್ಲ ಬಗೆಯ ಖಾಸಗಿ ಹುದ್ದೆಗಳು',`https://www.naukri.com/${sl}`],['LinkedIn',e?'Company and office jobs':'ಕಂಪನಿ ಮತ್ತು ಕಚೇರಿ ಹುದ್ದೆಗಳು',`https://www.linkedin.com/jobs/search/?keywords=${E(role)}&location=${E(loc=='India'?loc:loc+', India')}`],['Indeed',e?'Schools, hospitals, shops, offices':'ಶಾಲೆ, ಆಸ್ಪತ್ರೆ, ಅಂಗಡಿ, ಕಚೇರಿ',`https://in.indeed.com/jobs?q=${E(role||'jobs')}&l=${E(loc)}`],['Foundit',e?'Private jobs, freshers too':'ಖಾಸಗಿ ಹುದ್ದೆಗಳು, ಹೊಸಬರಿಗೂ',`https://www.foundit.in/search/${sl}`]);
+  if(role)L.push(['Apna',e?'Field, shop and delivery work, all India':'ಅಂಗಡಿ, ಡೆಲಿವರಿ, ಚಾಲಕ ಕೆಲಸ, ಅಖಿಲ ಭಾರತ',`https://apna.co/jobs?search=true&text=${E(role)}`])}
+ if(!pr){if(!lost)L.push(['Karnataka Careers',e?'Government notices':'ಸರ್ಕಾರಿ ನೇಮಕಾತಿ ಪ್ರಕಟಣೆಗಳು',role||city?`https://www.karnatakacareers.org/?s=${E(role||pl.n)}`:'https://www.karnatakacareers.org/karnataka-govt-jobs/']);
+  L.push([e?'Google: government jobs':'Google: ಸರ್ಕಾರಿ ಹುದ್ದೆಗಳು',e?'Latest notices on the web':'ಅಂತರ್ಜಾಲದ ಹೊಸ ಪ್ರಕಟಣೆಗಳು',`https://www.google.com/search?q=${E(`${text} government job recruitment ${area}`.trim())}&tbs=qdr:m`])}
+ const PL={Karnataka:'ಕರ್ನಾಟಕ',India:'ಭಾರತ'},shown=[text,city?(e?pl.n:/[\u0c80-\u0cff]/.test(pl.a[0])?pl.a[0]:pl.n):e?area:PL[area]].filter(Boolean).join(', ');
+ $('outgo').textContent=e?'More jobs outside Jobloka ↓':'ಹೊರಗಿನ ಇನ್ನಷ್ಟು ಹುದ್ದೆಗಳು ↓';
+ box.innerHTML=(co.length?`<h2>${e?`On company career pages (${co.length})`:`ಕಂಪನಿಗಳ ಕೆರಿಯರ್ ಪುಟದಲ್ಲಿ (${co.length})`}</h2><ul class="ops">${co.slice(0,n).map(j=>`<li><a href="${esc(j[2])}" target="_blank" rel="noopener"><b>${esc(j[0])}</b><span>${esc(j[3])} · ${esc(j[1])}</span></a></li>`).join('')}</ul>${co.length>n?`<button class="om" data-oall>${e?`Show all ${co.length}`:`ಎಲ್ಲ ${co.length} ತೋರಿಸಿ`}</button>`:''}`:'')
+ +`<h2>${e?'Search other job sites':'ಹೊರಗಿನ ತಾಣಗಳಲ್ಲೂ ಹುಡುಕಿ'}</h2><p>${e?`Each link opens the site with this search already done: <b>${esc(shown)}</b>`:`ಒತ್ತಿದರೆ ಆ ತಾಣದಲ್ಲಿ ಈ ಹುಡುಕಾಟ ತೆರೆಯುತ್ತದೆ: <b>${esc(shown)}</b>`}</p>${raw.length?`<p>${e?'Type the job in English to search more sites.':'ಹುದ್ದೆಯ ಹೆಸರನ್ನು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಿದರೆ ಇನ್ನಷ್ಟು ನಿಖರ ಫಲಿತಾಂಶ ಸಿಗುತ್ತದೆ.'}</p>`:''}<div class="og">${L.map(l=>`<a href="${esc(l[2])}" target="_blank" rel="noopener"><b>${l[0]} ↗</b><span>${l[1]}</span></a>`).join('')}</div><p class="ow">${e?'We have not checked the jobs on these sites. Do not pay anyone who asks money for a job.':'ಈ ತಾಣಗಳ ಹುದ್ದೆಗಳನ್ನು ನಾವು ಪರಿಶೀಲಿಸಿಲ್ಲ. ಕೆಲಸ ಕೊಡಿಸಲು ಹಣ ಕೇಳಿದರೆ ಕೊಡಬೇಡಿ.'}</p>`;
+}
 function draw(){
  const e=S.lang=='en',t=T[S.lang],P=v=>esc(Array.isArray(v)?v[e?1:0]:v),mon=s=>t.m.split(',')[D(s).getMonth()],fmt=s=>D(s).getDate()+' '+mon(s)+' '+D(s).getFullYear(),days=n=>n==0?t.d0:n==1?t.d1:t.d(n);
  H.lang=S.lang;$('lang').textContent=t.lang;$('q').placeholder=t.q;$('q').ariaLabel=t.q;$('clear').textContent=t.clear;
  $('qual').innerHTML=t.Q.map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');$('qual').value=S.qual;$('qual').ariaLabel=t.ql;
  $('reg').innerHTML=Object.entries(t.R).map(x=>`<option value="${x[0]}">${x[1]}</option>`).join('');$('reg').value=S.reg;$('reg').ariaLabel=t.R.all;
- const E=j=>j.last||j.until,K=j=>j.last||'9',live=JOBS.filter(j=>left(E(j))>=0).sort((a,b)=>K(a)<K(b)?-1:K(a)>K(b)?1:0),w=S.q.toLowerCase().split(/\s+/).filter(Boolean);
- const pre=live.filter(j=>(S.reg=='all'||j.r==S.reg)&&(!S.qual||j.q.includes(S.qual))&&(!S.sv||saved.includes(j.id))&&w.every(x=>[j.org,j.post,j.el,j.note,j.venue,DEPTS.find(d=>d[0]==dep[j.id]).slice(1,3)].flat().join(' ').toLowerCase().includes(x)));
+ const E=j=>j.last||j.until,K=j=>j.last||'9',live=JOBS.filter(j=>left(E(j))>=0).sort((a,b)=>K(a)<K(b)?-1:K(a)>K(b)?1:0),w=units(S.q);
+ const pre=live.filter(j=>(S.reg=='all'||j.r==S.reg)&&(!S.qual||j.q.includes(S.qual))&&(!S.sv||saved.includes(j.id))&&(!w.length||(x=>w.every(u=>hitOwn(u,x,j.s=='p')))(clean([j.org,j.post,j.el,j.note,j.venue,DEPTS.find(d=>d[0]==dep[j.id]).slice(1,3)].flat().join(' ')))));
  const isP=j=>j.s=='p',base=pre.filter(j=>!S.sec||(S.sec=='p')==isP(j));
  $('sec').innerHTML=[['',t.all],['g',t.sg],['p',t.sp]].map(x=>`<button data-sec="${x[0]}" aria-pressed="${S.sec==x[0]}">${x[1]} <span>${pre.filter(j=>!x[0]||(x[0]=='p')==isP(j)).length}</span></button>`).join('');
  const out=base.filter(j=>!S.dep||dep[j.id]==S.dep);
  $('soon').innerHTML=live.filter(j=>j.last&&!j.fair).slice(0,4).map(j=>`<a href="#job-${j.id}" data-job="${j.id}"><time datetime="${j.last}"><b>${D(j.last).getDate()}</b>${mon(j.last)}</time><span><strong>${P(j.post)}</strong><small>${P(j.org)}</small></span></a>`).join('')||`<p>${t.old}</p>`;
  const btn=d=>`<button data-dep="${d[0]}" aria-pressed="${S.dep==d[0]}">${ico(d[3])}<div>${d[e?2:1]}</div><span>${base.filter(j=>dep[j.id]==d[0]).length}</span></button>`,pv=d=>d[0].startsWith('p-');
- $('depts').innerHTML=(S.sec=='p'?'':`<h2>${t.hg}</h2>`+DEPTS.filter(d=>!pv(d)).map(btn).join(''))+(S.sec=='g'?'':`<h2>${t.hp}</h2>`+DEPTS.filter(pv).map(btn).join(''));
+ const dl=(h,f)=>{const a=DEPTS.filter(d=>f(d)&&(!w.length||S.dep==d[0]||base.some(j=>dep[j.id]==d[0])));return a.length?`<h2>${h}</h2>`+a.map(btn).join(''):''}; // a search hides departments with no match
+ $('depts').innerHTML=(S.sec=='p'?'':dl(t.hg,d=>!pv(d)))+(S.sec=='g'?'':dl(t.hp,pv));
  $('n').textContent=t.n(out.length);
  $('hgo').ariaLabel=e?'Search':'ಹುಡುಕಿ';$('hsn').textContent=saved.length;$('hsaved').ariaLabel=t.sv(saved.length);$('see').textContent=(e?`See ${t.n(out.length)}`:`${t.n(out.length)} ನೋಡಿ`)+' →';
  const og=(l,p)=>`<optgroup label="${l}">${DEPTS.filter(d=>d[0].startsWith('p-')==p).map(d=>`<option value="${d[0]}">${d[e?2:1]}</option>`).join('')}</optgroup>`;$('hdep').innerHTML=`<option value="">${e?'All departments':'ಎಲ್ಲ ಇಲಾಖೆಗಳು'}</option>`+og(t.hg,false)+og(t.hp,true);$('hdep').value=S.dep;$('hdep').ariaLabel=e?'Department':'ಇಲಾಖೆ';
@@ -220,7 +320,8 @@ $('savedb').textContent=t.sv(saved.length);$('savedb').ariaPressed=S.sv;$('clear
  const fee=j=>{const h=HELP[j.id]||{},f=h.fee;return isP(j)&&!f?t.fpriv:f=='none'?t.fnone:!f?t.funk:f.length==1&&!f[0][1]?t.free:f.map(x=>P(x[0])+': <b>'+(x[1]?'₹'+x[1].toLocaleString('en-IN'):t.free)+'</b>').join('<br>')};
  const help=j=>{const h=HELP[j.id]||{how:isP(j)?'co':'gen'},w=HOW[h.how],ul=(a,g='ul')=>`<${g}>${a.map(x=>`<li>${P(x)}</li>`).join('')}</${g}>`,sec=(k,b)=>b?`<div><h4>${k}</h4>${b}</div>`:'';
   return `<details class="help" data-help="${j.id}"${opened.has(j.id)?' open':''}><summary>${t.hp1}</summary><div class="hg">${sec(h.how=='walk'?t.hw:t.hh[0],ul(w.steps,'ol'))}${sec(t.hh[1],ul(h.docs||w.docs))}${sec(t.hh[2],h.sel&&`<p>${P(h.sel)}</p>`)}${sec(t.hh[3],h.prep&&ul(h.prep))}</div><p class="hm">${t.more.map(m=>`<a href="#article-${m[0]}">${m[1]}</a>`).join('')}</p></details>`};
- $('list').innerHTML=DEPTS.map(d=>{const js=out.filter(j=>dep[j.id]==d[0]);return js.length?`<section class="dep"><h2>${ico(d[3])}${d[e?2:1]}</h2>${js.map(j=>{const n=j.last?left(j.last):99,on=saved.includes(j.id);return `<article class="job" id="job-${j.id}"><div><h3>${P(j.post)}</h3><div class="org">${P(j.org)}</div><dl>${row(t.vac,j.v,'vac')}${row(t.ql,j.el||(isP(j)?t.seep:t.see))}${row(t.exp,j.exp)}${row(t.age,j.age)}${row(t.ven,j.venue)}<div class="fee"><dt>${t.fee}</dt><dd>${fee(j)}</dd></div></dl>${HELP[j.id]?.fl?`<p class="fl">${t.fl+fmt(HELP[j.id].fl)}</p>`:''}${j.open&&left(j.open)>0?`<p class="note">${t.open+fmt(j.open)}</p>`:''}${j.note?`<p class="note">${P(j.note)}</p>`:''}</div><div class="end"><div class="date"><small>${j.fair?t.day:t.last}</small><b>${j.last?fmt(j.last):t.nod}</b><span class="${n<8?'hot':''}">${j.fair?'':j.last?days(n):t.soonest}</span></div>${j.go?`<a class="go" href="${esc(j.go)}">${isP(j)?t.co:t.go}</a>`:''}<div class="alt"><a href="${esc(j.src)}">${t.src}</a><button data-save="${j.id}" aria-pressed="${on}">${on?t.un:t.save}</button></div></div>${help(j)}</article>`}).join('')}</section>`:''}).join('')||`<p class="none">${live.length?t.none:t.old}</p>`;
+ $('list').innerHTML=DEPTS.map(d=>{const js=out.filter(j=>dep[j.id]==d[0]);return js.length?`<section class="dep"><h2>${ico(d[3])}${d[e?2:1]}</h2>${js.map(j=>{const n=j.last?left(j.last):99,on=saved.includes(j.id);return `<article class="job" id="job-${j.id}"><div><h3>${P(j.post)}</h3><div class="org">${P(j.org)}</div><dl>${row(t.vac,j.v,'vac')}${row(t.ql,j.el||(isP(j)?t.seep:t.see))}${row(t.exp,j.exp)}${row(t.age,j.age)}${row(t.ven,j.venue)}<div class="fee"><dt>${t.fee}</dt><dd>${fee(j)}</dd></div></dl>${HELP[j.id]?.fl?`<p class="fl">${t.fl+fmt(HELP[j.id].fl)}</p>`:''}${j.open&&left(j.open)>0?`<p class="note">${t.open+fmt(j.open)}</p>`:''}${j.note?`<p class="note">${P(j.note)}</p>`:''}</div><div class="end"><div class="date"><small>${j.fair?t.day:t.last}</small><b>${j.last?fmt(j.last):t.nod}</b><span class="${n<8?'hot':''}">${j.fair?'':j.last?days(n):t.soonest}</span></div>${j.go?`<a class="go" href="${esc(j.go)}">${isP(j)?t.co:t.go}</a>`:''}<div class="alt"><a href="${esc(j.src)}">${t.src}</a><button data-save="${j.id}" aria-pressed="${on}">${on?t.un:t.save}</button></div></div>${help(j)}</article>`}).join('')}</section>`:''}).join('')||`<p class="none">${!live.length?t.old:!S.sv&&(w.length||S.dep)?(e?'Not in our list now. See the outside jobs below.':'ನಮ್ಮ ಪಟ್ಟಿಯಲ್ಲಿ ಈಗ ಇಲ್ಲ. ಕೆಳಗಿನ ಹೊರಗಿನ ಹುದ್ದೆಗಳನ್ನು ನೋಡಿ.'):t.none}</p>`;
+ outside(out.length);
  $('ext').innerHTML=LINKS.map(l=>`<a href="${l[2]}">${l[e?1:0]}</a>`).join('');
 }
 const co=()=>(location.hash.match(/^#companies(?:-(\w+))?$/)||0)&&(CO.find(c=>c.id==RegExp.$1)||CO[0]),copen=new Set;
@@ -392,6 +493,7 @@ $('hs').addEventListener('submit',ev=>{ev.preventDefault();toJobs()});$('hdep').
 $('hsaved').addEventListener('click',()=>{clear();S.sv=true;draw();toJobs()});
 document.addEventListener('click',ev=>{const g=ev.target.closest('[data-gosec]');if(g){clear();S.sec=g.dataset.gosec;draw()}if(!ev.target.closest('.menu summary'))$('menu').open=false});
 document.addEventListener('keydown',ev=>{if(ev.key=='Escape'&&$('menu').open){$('menu').open=false;$('menu').firstElementChild.focus()}});
+$('outgo').addEventListener('click',()=>$('outs').scrollIntoView());$('outs').addEventListener('click',ev=>{if(ev.target.closest('[data-oall]')){const n=$('outs').querySelectorAll('.ops li').length;oall=S.q+'|'+S.dep;draw();$('outs').querySelectorAll('.ops a')[n]?.focus({preventScroll:true})}});
 for(const k of['qual','reg'])$(k).addEventListener('change',()=>{S[k]=$(k).value;draw()});
 $('q').value=S.q;draw();if(SH())shOn();read();if(SH())shGo();
 }</script></body></html>
