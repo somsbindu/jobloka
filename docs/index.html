@@ -132,7 +132,7 @@ svg.pic{stroke:none;width:100%;height:auto}
 @media(max-width:560px){.top{padding-top:10px;gap:10px}.logo svg{width:52px;height:52px}.logo{gap:10px}.logo b{font-size:38px}.tr{gap:4px 10px}#hsaved{padding-left:10px}#hsaved span{display:none}.hs select{flex-basis:112px;padding:6px 4px;font-size:15px}.hs input{padding-left:12px}.tru{grid-template-columns:minmax(0,1fr);gap:9px}.tru li{align-items:center;font-size:16px}.tru b{display:inline}.aud,#soon{grid-template-columns:minmax(0,1fr)}.aud{padding:20px 18px;gap:18px}.cat{grid-template-columns:repeat(2,minmax(0,1fr))}.num dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 0;padding:20px 6px}.num dl div{padding-left:18px}.num dl div:nth-child(odd){border:0}.job{padding:16px}.menu nav{gap:0 16px;padding:10px 16px}.menu nav a{font-size:16px}}
 @media(max-width:380px){.logo svg{width:46px;height:46px}.logo b{font-size:33px}}@media(max-width:340px){.logo svg{display:none}}
 #outs{margin-top:30px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--tint);scroll-margin-top:16px}#outs h2{font-size:21px;margin:0 0 6px}#outs p{margin:4px 0 0}#outs .ops+h2,#outs .om+h2{margin-top:26px}#outs .ops{margin-bottom:6px}.om{min-height:44px;border:0;background:none;color:var(--green);font-weight:600;text-decoration:underline;padding:0}
-.og{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}.og a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);text-decoration:none;color:var(--ink)}.og b{display:block;color:var(--green);font-weight:600}.og span{font-size:15.500px;color:var(--soft)}.og a:hover b{text-decoration:underline}.ow{font-size:16px;color:var(--soft)}@media(max-width:560px){#outs{padding:18px 16px}.og{grid-template-columns:minmax(0,1fr);gap:10px}}
+.azs{list-style:none;margin:10px 0 6px;padding:0}.azs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;border-top:1px solid var(--line);padding:8px 0}.aj{text-decoration:none;padding:2px 0}.aj b{display:block;font-weight:500}.aj span{display:block;color:var(--soft);font-size:16px}.aj:hover b{text-decoration:underline}.ad{display:grid;place-items:center;width:120px;height:32px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-weight:700;font-size:17px;text-decoration:none}#outs .om+h2,#outs .azs+h2{margin-top:26px}.og{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:14px 0}.og a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);text-decoration:none;color:var(--ink)}.og b{display:block;color:var(--green);font-weight:600}.og span{font-size:15.500px;color:var(--soft)}.og a:hover b{text-decoration:underline}.ow{font-size:16px;color:var(--soft)}@media(max-width:560px){#outs{padding:18px 16px}.og{grid-template-columns:minmax(0,1fr);gap:10px}}
 #filt{display:none}.busy>:is(.hero,.intro){display:none}.busy #jobs{padding-top:0}.busy #sec{margin-top:4px}#qbar:empty{display:none}#qbar{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:10px;margin:14px 0 4px}#qbar .fs select{min-height:46px}.busy .none{padding:12px 0 0}.busy #outs{margin-top:20px}@media(max-width:920px){.busy #jobs aside{display:none}}@media(max-width:560px){.busy .bar{margin-top:4px}.busy .dep:first-child{margin-top:4px}#qbar{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}#qbar .fs svg{display:none}#qbar .fs select{padding-left:12px;font-size:16px}}
 @media(min-width:561px){.busy .main>div{display:flex;flex-direction:column}.busy #qbar{order:-1}}
 @media(max-width:560px){.hs select{display:none}body:has(#home.busy:not([hidden])) .sb{display:none}body:has(#home.busy:not([hidden])) .top{padding-bottom:4px}.busy #sec{margin-top:0}.busy #sec button{min-height:44px;font-size:16px}.busy .main{padding-top:0}
@@ -181,21 +181,22 @@ svg.pic{stroke:none;width:100%;height:auto}
 <main class="band" id="gt" hidden><div class="in cov" id="gall"><a class="back" href="#top">← <span data-kn>ಮುಖಪುಟ</span><span data-en>Home</span></a><h1><span data-kn>ಗೀತಾಸಾರ</span><span data-en>Geetasara</span></h1><p class="sub"><span data-kn>ಭಗವದ್ಗೀತೆ ಮತ್ತು ಪುರಾಣ ಗ್ರಂಥಗಳು ಹೇಳಿದ ಕಥೆಗಳು, ಏಕಾಗ್ರತೆ ಮತ್ತು ಜೀವನದ ಪಾಠಗಳು. ದಿನಕ್ಕೊಂದು ಕಥೆ, ಹೊಸದು ಮೊದಲು.</span><span data-en>Stories told by the Bhagavad Gita and the Puranas, with lessons on focus and life. One story a day, newest first.</span></p><div id="gkind" class="jg"></div><div id="glist" class="alist"></div></div><article class="read gone" id="gone"></article></main>
 <main class="band" id="reader" hidden><article class="read" id="art"></article></main>
 <footer class="band"><div class="in"><b>Jobloka</b><span><span data-kn>ಖಾಸಗಿ ಮಾಹಿತಿ ತಾಣ, ಸರ್ಕಾರದ್ದಲ್ಲ</span><span data-en>A private information site, not run by the government</span></span></div></footer>
-<script src="jobs.js?v=202612301324"></script>
-<script src="articles.js?v=202612301324"></script>
-<script src="help.js?v=202612301324"></script>
-<script src="study.js?v=202612301324"></script>
-<script src="coaching.js?v=202612301324"></script>
-<script src="college.js?v=202612301324"></script>
-<script src="scholarship.js?v=202612301324"></script>
-<script src="loan.js?v=202612301324"></script>
-<script src="jnana.js?v=202612301324"></script><script src="quiz.js?v=202612301324"></script>
-<script src="geeta.js?v=202612301324"></script>
-<script src="kali.js?v=202612301324"></script>
-<script src="desha.js?v=202612301324"></script>
-<script src="news.js?v=202612301324"></script>
-<script src="openings.js?v=202612301324"></script>
-<script src="companies.js?v=202612301324"></script>
+<script src="jobs.js?v=202612301456"></script>
+<script src="articles.js?v=202612301456"></script>
+<script src="help.js?v=202612301456"></script>
+<script src="study.js?v=202612301456"></script>
+<script src="coaching.js?v=202612301456"></script>
+<script src="college.js?v=202612301456"></script>
+<script src="scholarship.js?v=202612301456"></script>
+<script src="loan.js?v=202612301456"></script>
+<script src="jnana.js?v=202612301456"></script><script src="quiz.js?v=202612301456"></script>
+<script src="geeta.js?v=202612301456"></script>
+<script src="kali.js?v=202612301456"></script>
+<script src="desha.js?v=202612301456"></script>
+<script src="news.js?v=202612301456"></script>
+<script src="openings.js?v=202612301456"></script>
+<script src="companies.js?v=202612301456"></script>
+<script src="adzuna.js?v=202612301456"></script>
 <script>{
 const $=i=>document.getElementById(i),H=document.documentElement,esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
@@ -275,7 +276,12 @@ const has=(txt,a)=>a.length>3||/[^\x00-\x7f]/.test(a)?txt.includes(a):(' '+txt.r
 const hitOwn=(u,txt,priv)=>u.g?!priv:u.v?priv:txt.includes(u.t)||!!u.en&&u.en!=u.t&&has(txt,clean(u.en))||!!u.p&&u.p.a.some(a=>txt.includes(clean(a)));
 const HSET=new Set(Object.values(HAND).flat()),alive=j=>!j[3]||j[3].length<10||!HSET.has(j)||left(j[3])>=0;
 const KAR=new RegExp(PLACES.filter(p=>p.k).flatMap(p=>[p.n,p.o]).filter(Boolean).join('|'),'i');
-let oall='',on_=6;
+// Jobs from Adzuna's API (adzuna.js). Its terms: a linked "Adzuna" label of 116 x 23 px or more on each ad, regular refresh, no totals or other figures from the listings.
+// The list hides itself when it has not been refreshed for three days. AZC: words that a category answers to besides the title.
+const AZC={it:'software it developer computer',engineering:'engineer',sales:'sales','accounting-finance':'accountant accounts finance bank','customer-services':'customer service',teaching:'teacher school education lecturer','healthcare-nursing':'health hospital medical','hospitality-catering':'hotel',admin:'office',hr:'hr','logistics-warehouse':'warehouse logistics',retail:'shop retail store',manufacturing:'production factory manufacturing','pr-advertising-marketing':'marketing','trade-construction':'construction','creative-design':'designer','scientific-qa':'science research',legal:'legal',graduate:'graduate fresher','domestic-help-cleaning':'housekeeping'};
+const AZL=typeof AZ=='object'&&left(AZ.on)>=-3?AZ.j:[];
+const norm=s=>' '+clean(s).replace(/[^a-z0-9+#.]+/g,' ')+' ',inTxt=(t,r)=>clean(r).split(' ').every(x=>t.includes(' '+x+(x.length<4?' ':'')));
+let oall='',on_=6,an_=8;
 function outside(own){
  const e=S.lang=='en',us=units(S.q),allp=S.sec=='p'&&!us.length&&!S.dep,on=!S.sv&&(us.length||S.dep||allp),box=$('outs');box.hidden=!on;$('outgo').hidden=!on||!own;if(!on)return;
  const gov=S.sec=='g'||us.some(u=>u.g)||!S.sec&&!us.some(u=>u.v)&&S.dep&&!S.dep.startsWith('p-'),pr=S.sec=='p'||us.some(u=>u.v)||S.dep.startsWith('p-');
@@ -287,7 +293,10 @@ function outside(own){
   for(const c of CO)for(const v of c.l)for(const j of v.jobs){if(seen.has(j[2])||!alive(j))continue;const txt=clean(j[0]+' '+v.n),at=clean(j[1]);
    if((rest.length?rest.map(u=>u.en):dw?[dw]:[]).every(r=>clean(r).split(' ').every(x=>(' '+txt.replace(/[^a-z0-9+#.]+/g,' ')+' ').includes(' '+x+(x.length<4?' ':''))))&&(!pl||(pl.o?pl.a.some(a=>at.includes(a)):KAR.test(at)))&&(S.reg!='k'||KAR.test(at))){seen.add(j[2]);co.push([...j.slice(0,3),v.n,KAR.test(at),HSET.has(j)?'':j[3]||''])}}
   co.sort((a,b)=>b[4]-a[4]||(a[5]<b[5]?1:a[5]>b[5]?-1:0))}
- const key=S.q+'|'+S.dep+'|'+S.sec+'|'+S.reg,n=oall==key?on_:allp?12:6,more=Math.min(50,co.length-n);
+ const key=S.q+'|'+S.dep+'|'+S.sec+'|'+S.reg,n=oall==key?on_:allp?12:6,more=Math.min(50,co.length-n),an=oall==key?an_:allp?12:8;
+ const want=rest.length?rest.map(u=>u.en):dw?[dw]:[];let az=[];
+ if(!gov&&!raw.length&&S.reg!='i'&&(want.length||pl||allp)){for(const j of AZL){const at=clean(j[1]);if(pl&&(pl.o?!pl.a.some(a=>at.includes(clean(a))):!pl.k))continue;const t=norm(j[0].replace(/device drivers?/i,'')),top=want.every(r=>inTxt(t,r));if(top||want.every(r=>inTxt(norm(j[0]+' '+j[2]+' '+(AZC[j[5]]||'')),r)))az.push([j,top])}
+  az.sort((a,b)=>b[1]-a[1])}
  // 2. the same search on outside sites
  const city=pl?.o||'',ka=!pl||pl.k,area=city||(S.reg=='i'?'India':'Karnataka'),loc=city?city+(ka?', Karnataka':''):area,E=encodeURIComponent;
  const slug=s=>s.toLowerCase().replace(/c\+\+/g,'c plus plus').replace(/c#/g,'c sharp').replace(/\.net\b/g,' dot net').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),sl=(role?slug(role)+'-':'')+'jobs-in-'+slug(area);
@@ -300,6 +309,7 @@ function outside(own){
  const PL={Karnataka:'ಕರ್ನಾಟಕ',India:'ಭಾರತ'},shown=[text,city?(e?pl.n:/[\u0c80-\u0cff]/.test(pl.a[0])?pl.a[0]:pl.n):e?area:PL[area]].filter(Boolean).join(', ');
  $('outgo').textContent=e?'More jobs outside Jobloka ↓':'ಹೊರಗಿನ ಇನ್ನಷ್ಟು ಹುದ್ದೆಗಳು ↓';
  box.innerHTML=(co.length?`<h2>${e?`On company career pages (${co.length})`:`ಕಂಪನಿಗಳ ಕೆರಿಯರ್ ಪುಟದಲ್ಲಿ (${co.length})`}</h2><ul class="ops">${co.slice(0,n).map(j=>`<li><a href="${esc(j[2])}" target="_blank" rel="noopener"><b>${esc(j[0])}</b><span>${esc(j[3])} · ${esc(j[1])}</span></a></li>`).join('')}</ul>${co.length>n?`<button class="om" data-oall>${e?`Show ${more} more`:`ಇನ್ನೂ ${more} ತೋರಿಸಿ`}</button>`:''}`:'')
+ +(az.length?`<h2>${e?'More private jobs in Karnataka':'ಕರ್ನಾಟಕದ ಇನ್ನಷ್ಟು ಖಾಸಗಿ ಹುದ್ದೆಗಳು'}</h2><p class="ow">${e?'These come from Adzuna, and we have not checked them. Confirm the place and the last date on the job’s own page. Do not pay anyone for a job.':'ಇವು Adzuna ತಾಣದಿಂದ ಬಂದಿವೆ, ನಾವು ಪರಿಶೀಲಿಸಿಲ್ಲ. ಊರು ಮತ್ತು ಕೊನೆಯ ದಿನವನ್ನು ಆ ಹುದ್ದೆಯ ಪುಟದಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಕೆಲಸಕ್ಕಾಗಿ ಹಣ ಕೊಡಬೇಡಿ.'}</p><ul class="azs">${az.slice(0,an).map(([j])=>`<li><a class="aj" href="https://www.adzuna.in/details/${j[3]}${esc(AZ.u)}" target="_blank" rel="noopener"><b>${esc(j[0])}</b><span>${esc(j[2])} · ${esc(j[1])} · ${D(j[4]).getDate()} ${T[S.lang].m.split(',')[D(j[4]).getMonth()]}</span></a><a class="ad" href="https://www.adzuna.in/" target="_blank" rel="noopener">Adzuna</a></li>`).join('')}</ul>${az.length>an?`<button class="om" data-aall>${e?'Show more':'ಇನ್ನಷ್ಟು ತೋರಿಸಿ'}</button>`:''}`:'')
  +`<h2>${e?'Search other job sites':'ಹೊರಗಿನ ತಾಣಗಳಲ್ಲೂ ಹುಡುಕಿ'}</h2><p>${e?`Each link opens the site with this search already done: <b>${esc(shown)}</b>`:`ಒತ್ತಿದರೆ ಆ ತಾಣದಲ್ಲಿ ಈ ಹುಡುಕಾಟ ತೆರೆಯುತ್ತದೆ: <b>${esc(shown)}</b>`}</p>${raw.length?`<p>${e?'Type the job in English to search more sites.':'ಹುದ್ದೆಯ ಹೆಸರನ್ನು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಿದರೆ ಇನ್ನಷ್ಟು ನಿಖರ ಫಲಿತಾಂಶ ಸಿಗುತ್ತದೆ.'}</p>`:''}<div class="og">${L.map(l=>`<a href="${esc(l[2])}" target="_blank" rel="noopener"><b>${l[0]} ↗</b><span>${l[1]}</span></a>`).join('')}</div><p class="ow">${e?'We have not checked the jobs on these sites. Do not pay anyone who asks money for a job.':'ಈ ತಾಣಗಳ ಹುದ್ದೆಗಳನ್ನು ನಾವು ಪರಿಶೀಲಿಸಿಲ್ಲ. ಕೆಲಸ ಕೊಡಿಸಲು ಹಣ ಕೇಳಿದರೆ ಕೊಡಬೇಡಿ.'}</p>`;
 }
 // While a search, department or saved list is open, the welcome part steps aside so the answers sit right under the search bar.
@@ -512,7 +522,7 @@ document.querySelector('.logo').addEventListener('click',()=>{if(busy()){clear()
 $('hsaved').addEventListener('click',()=>{clear();S.sv=true;draw();toJobs()});
 document.addEventListener('click',ev=>{const g=ev.target.closest('[data-gosec]');if(g){clear();S.sec=g.dataset.gosec;draw()}if(!ev.target.closest('.menu summary'))$('menu').open=false});
 document.addEventListener('keydown',ev=>{if(ev.key=='Escape'&&$('menu').open){$('menu').open=false;$('menu').firstElementChild.focus()}});
-$('outgo').addEventListener('click',()=>$('outs').scrollIntoView());$('outs').addEventListener('click',ev=>{if(ev.target.closest('[data-oall]')){const n=$('outs').querySelectorAll('.ops li').length;oall=S.q+'|'+S.dep+'|'+S.sec+'|'+S.reg;on_=n+50;draw();$('outs').querySelectorAll('.ops a')[n]?.focus({preventScroll:true})}});
+$('outgo').addEventListener('click',()=>$('outs').scrollIntoView());$('outs').addEventListener('click',ev=>{if(ev.target.closest('[data-oall]')){const n=$('outs').querySelectorAll('.ops li').length;oall=S.q+'|'+S.dep+'|'+S.sec+'|'+S.reg;on_=n+50;an_=$('outs').querySelectorAll('.azs li').length||8;draw();$('outs').querySelectorAll('.ops a')[n]?.focus({preventScroll:true})}else if(ev.target.closest('[data-aall]')){const n=$('outs').querySelectorAll('.azs li').length;on_=$('outs').querySelectorAll('.ops li').length||6;oall=S.q+'|'+S.dep+'|'+S.sec+'|'+S.reg;an_=n+50;draw();$('outs').querySelectorAll('.aj')[n]?.focus({preventScroll:true})}});
 for(const k of['qual','reg'])$(k).addEventListener('change',()=>{S[k]=$(k).value;draw()});
 $('q').value=S.q;draw();if(SH())shOn();read();if(SH())shGo();
 }</script></body></html>
