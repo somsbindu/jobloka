@@ -56,7 +56,7 @@ Adani Green Energy|pow|-|https://careers.adani.com/
 Solar Industries|eng|-|-
 SBI Life Insurance|bank|-|https://www.sbilife.co.in/en/about-us/careers-opportunity
 Samvardhana Motherson|auto|-|-
-BSE|bank|-|-
+BSE|bank|-|https://bseindia.com/static/about/careers.aspx
 Trent|ret|-|-
 Bosch|auto|bosch|https://careers.smartrecruiters.com/BoschGroup
 Tech Mahindra|it|-|https://careers.techmahindra.com/CurrentOpportunity.aspx
@@ -91,7 +91,7 @@ Vodafone Idea|tel|-|https://careers.vodafoneidea.com/go/Sales-and-Distribution-J
 Cummins India|eng|cummins|https://cummins.jobs/jobs
 Dr. Reddy's|phar|drreddys|https://careers.drreddys.com/jobs
 Britannia|fmcg|-|https://www.britannia.co.in/careers
-Tata Consumer Products|fmcg|-|-
+Tata Consumer Products|fmcg|-|https://careers.tataconsumer.com/
 LG Electronics India|eng|-|-
 Mankind Pharma|phar|-|https://careers.mankindpharma.com/
 HDFC Asset Management|bank|-|-
@@ -122,7 +122,7 @@ CARS24|auto|-|https://careers.cars24.com/
 Eruditus|edu|-|-
 Zetwerk|eng|-|https://www.zetwerk.com/careers/
 BharatPe|fin|-|https://bharatpe.com/career
-Physics Wallah|edu|-|-
+Physics Wallah|edu|-|https://pw.live/life
 Infra.Market|real|-|https://infra.market/careers
 Games24x7|med|-|-
 Mobile Premier League|med|-|-
@@ -329,8 +329,8 @@ const HAND={
 "Upstox":[["Product Intern - CX", "Bengaluru", "https://upstox.com/careers/"], ["Associate Manager - Taxation", "Mumbai", "https://upstox.com/careers/"]],
 "Spinny":[["Assistant Manager HR Operations", "Gurugram", "https://www.spinny.com/careers/"], ["Senior Product Manager", "Gurugram", "https://www.spinny.com/careers/"], ["Group Product Manager", "Gurugram", "https://www.spinny.com/careers/"], ["Group Product Manager, Autocar India", "Gurugram", "https://www.spinny.com/careers/"], ["Photo Editor (Autocar)", "Mumbai", "https://www.spinny.com/careers/"]],
 "slice":[["Fraud Analyst", "Bengaluru", "https://careers.kula.ai/slice/50605-fraud-analyst?jobs=true"], ["AML Associate", "Bengaluru", "https://careers.kula.ai/slice/50616-aml-associate?jobs=true"], ["Management Auditor", "Bengaluru", "https://careers.kula.ai/slice/50604-management-auditor?jobs=true"], ["Senior Product Analyst", "Bengaluru", "https://careers.kula.ai/slice/50615-senior-product-analyst?jobs=true"], ["SRE 2", "Bengaluru", "https://careers.kula.ai/slice/50600-sre-2?jobs=true"], ["SRE 3", "Bengaluru", "https://careers.kula.ai/slice/50598-sre-3?jobs=true"], ["Assistant Manager - Operations", "Guwahati", "https://careers.kula.ai/slice/50609-assistant-manager-operations?jobs=true"], ["Branch Sales Manager", "India (remote)", "https://careers.kula.ai/slice/50614-branch-sales-manager?jobs=true"], ["Credit Manager", "India (remote)", "https://careers.kula.ai/slice/50612-credit-manager?jobs=true"], ["Branch Head", "India (remote)", "https://careers.kula.ai/slice/50617-branch-head?jobs=true"]],
-"UltraTech Cement":[["Engineer / Senior Engineer / Assistant Manager, Project Electrical (last date 30 December 2026)", "Khor, Madhya Pradesh", "https://careers.adityabirla.com/job-search/job-details/ABG118448", "2026-12-30"], ["Mechanical, packing plant and ball mill (last date 8 January 2027)", "Surat", "https://careers.adityabirla.com/job-search/job-details/ABG116835", "2027-01-08"], ["Projects, civil (last date 24 January 2027)", "Guwahati", "https://careers.adityabirla.com/job-search/job-details/ABG112316", "2027-01-24"]],
-"Hindalco Industries":[["Lead Planning (last date 30 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG117472", "2026-12-30"], ["Technical Service, customer (last date 30 December 2026)", "Vadodara", "https://careers.adityabirla.com/job-search/job-details/ABG116477", "2026-12-30"], ["Unit In-charge (last date 31 December 2026)", "Renusagar, Uttar Pradesh", "https://careers.adityabirla.com/job-search/job-details/ABG115858", "2026-12-31"], ["Stores Issues and Inventory Support (last date 9 January 2027)", "Nagpur", "https://careers.adityabirla.com/job-search/job-details/ABG118458", "2027-01-09"]],
+"UltraTech Cement":[["Mechanical, packing plant and ball mill (last date 8 January 2027)", "Surat", "https://careers.adityabirla.com/job-search/job-details/ABG116835", "2027-01-08"], ["Projects, civil (last date 24 January 2027)", "Guwahati", "https://careers.adityabirla.com/job-search/job-details/ABG112316", "2027-01-24"]],
+"Hindalco Industries":[["Unit In-charge (last date 31 December 2026)", "Renusagar, Uttar Pradesh", "https://careers.adityabirla.com/job-search/job-details/ABG115858", "2026-12-31"], ["Stores Issues and Inventory Support (last date 9 January 2027)", "Nagpur", "https://careers.adityabirla.com/job-search/job-details/ABG118458", "2027-01-09"]],
 "Grasim Industries":[["Unit Logistic Coordinator (last date 1 January 2027)", "Karwar", "https://careers.adityabirla.com/job-search/job-details/ABG118127", "2027-01-01"], ["Front Line Officer - Environment (last date 9 January 2027)", "Bharuch", "https://careers.adityabirla.com/job-search/job-details/ABG117172", "2027-01-09"], ["Front Line Officer - Accounts Payables (last date 31 January 2027)", "Nagda", "https://careers.adityabirla.com/job-search/job-details/ABG118437", "2027-01-31"], ["Section Head - Taxation (last date 5 January 2027)", "Nagda", "https://careers.adityabirla.com/job-search/job-details/ABG116464", "2027-01-05"], ["Central Demand Planning Executive, paints (last date 5 January 2027)", "Mumbai", "https://careers.adityabirla.com/job-search/job-details/ABG116958", "2027-01-05"], ["Area Franchisee Manager, paints (last date 28 February 2027)", "Jodhpur", "https://careers.adityabirla.com/job-search/job-details/ABG116655", "2027-02-28"]],
 "Aditya Birla Capital":[["Customer Service Executive (last date 5 January 2027)", "Hisar", "https://careers.adityabirla.com/job-search/job-details/ABG117333", "2027-01-05"], ["Regional Customer Success Manager (last date 7 January 2027)", "Chennai", "https://careers.adityabirla.com/job-search/job-details/ABG118345", "2027-01-07"], ["CM - HDFC BB (last date 5 January 2027)", "Begusarai", "https://careers.adityabirla.com/job-search/job-details/ABG113276", "2027-01-05"], ["National Sales Manager - HDFC Securities (last date 28 February 2027)", "Mumbai", "https://careers.adityabirla.com/job-search/job-details/ABG118117", "2027-02-28"]],
 "Hindustan Aeronautics (HAL)":[["Visiting Consultant, Medicine, Industrial Health Center (last date 5 January 2027)", "Bengaluru", "https://hal-india.co.in/career", "2027-01-05"]],
